@@ -1,0 +1,303 @@
+/* src/App.css */
+body {
+  font-family: sans-serif;
+  background-color: #f0f2f5; /* Latar belakang abu-abu muda yang netral */
+}
+
+.dashboard-app {
+  /* Biarkan kosong, ini hanya wrapper */
+}
+
+/* Container utama dashboard */
+.dashboard-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: 30px auto;
+  font-family: sans-serif;
+}
+
+.dashboard-title {
+  text-align: center;
+}
+
+/* Wrapper untuk filter */
+.filter-container {
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #f4f4f4;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.filter-label {
+  margin-right: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.filter-select {
+  padding: 10px;
+  font-size: 16px;
+  min-width: 220px;
+}
+
+/* === Layout Kiri-Kanan (Anti-Flicker) === */
+.content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.kpi-section {
+  flex: 1;
+  min-width: 320px;
+}
+
+.chart-section {
+  flex: 1.5;
+  min-width: 400px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+/* Kontainer untuk 9 Kartu KPI */
+.kpi-container {
+  display: grid;
+  /* Memaksa 3 kolom agar pas 3 baris */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.kpi-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.kpi-label {
+  display: block;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.kpi-value {
+  display: block;
+  /* Ukuran font dikecilkan sedikit agar muat 3 kolom */
+  font-size: 24px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* Style untuk Tombol Toggle */
+.toggle-button {
+  padding: 8px 12px;
+  margin: 0 5px;
+  border: 1px solid #ccc;
+  background: #ffffff;
+  color: #333;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.toggle-button-active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+  font-weight: bold;
+}
+
+/* === STYLE UNTUK HALAMAN ADMIN === */
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.admin-logout-button {
+  padding: 10px 20px;
+  background: #dc3545; /* Merah */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.admin-logout-button:hover {
+  background: #c82333;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  overflow: hidden; /* Biar radiusnya terlihat */
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.admin-table th {
+  background-color: #f4f4f4;
+  font-size: 14px;
+}
+
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-button-delete {
+  padding: 8px 12px;
+  background: #e74c3c; /* Merah muda */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.admin-button-delete:hover {
+  background: #c0392b;
+}
+
+/* === AKHIR STYLE ADMIN === */
+
+/* === STYLE BARU UNTUK KONTROL ADMIN === */
+
+.admin-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pagination-button {
+  padding: 8px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pagination-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* === STYLE BARU UNTUK SEARCH BAR ADMIN === */
+
+.admin-search-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex-grow: 1; /* Biarkan search bar memanjang */
+  min-width: 250px;
+}
+
+.admin-search-input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* === STYLE UNTUK KPI ADMIN (5 KOLOM) === */
+
+.admin-kpi-container {
+  display: grid;
+  /* Paksa 5 kolom di layar lebar (desktop) */
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* Saat layar laptop kecil, kita ubah jadi 3 kolom */
+@media (max-width: 1200px) {
+  .admin-kpi-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Saat layar tablet, kita ubah jadi 2 kolom */
+@media (max-width: 768px) {
+  .admin-kpi-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Saat layar HP, kita ubah jadi 1 kolom */
+@media (max-width: 576px) {
+  .admin-kpi-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.admin-kpi-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  text-align: center; /* Rata tengah */
+}
+
+.admin-kpi-label {
+  display: block; /* Agar nilai pindah ke bawah */
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px; /* Jarak setelah label (2 baris) */
+}
+
+.admin-kpi-value {
+  display: block; /* Agar nilai pindah ke bawah */
+  font-size: 28px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* Warna khusus untuk rasio */
+.admin-kpi-value.rasio {
+  color: #007bff; /* Biru */
+}
+
+/* Warna khusus untuk rasio swasta */
+.admin-kpi-value.rasio-swasta {
+  color: #dc3545; /* Merah */
+}
