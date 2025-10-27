@@ -483,3 +483,15 @@ body {
   flex-wrap: wrap; /* Pastikan sudah ada */
   gap: 20px; /* Beri jarak antar elemen */
 }
+
+/* === STYLE BARU UNTUK FILTER JENJANG & JENIS PTK === */
+
+/* Kita bisa re-use style .filter-group dan .filter-label */
+/* Hanya perlu pastikan .filter-container punya cukup ruang */
+.filter-container {
+  align-items: flex-end; /* Ratakan bagian bawah filter */
+}
+
+/* Style tambahan jika diperlukan untuk dropdown spesifik */
+/* .jenjang-filter-select { ... } */
+/* .ptk-filter-select { ... } */
